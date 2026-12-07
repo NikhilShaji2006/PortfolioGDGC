@@ -12,7 +12,6 @@ A simple, single-page developer portfolio template built with plain HTML, CSS, a
 5. *(Optional)* **Deploy** via **Settings → Pages → Deploy from a branch** (`main` / `/ (root)`).
 =======
 5. **Deploy** with **Settings → Pages → Deploy from a branch** (`main` / root).
->>>>>>> 148c6d350359927a2d3ae289cfa2f19db05acc33
 
 ## What’s Inside `PROFILE` (`index.html`)
 
